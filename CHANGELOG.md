@@ -37,7 +37,7 @@ Documentation changes.
 
 ### v0.3.2
 
-* Documentation changes.
+Documentation changes.
 
 ### v0.3.1
 
