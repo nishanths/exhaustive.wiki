@@ -63,6 +63,6 @@ Documentation changes.
   documentation for details.
 * The analyzer no longer suggests fixes. 
 
-### earlier tags
+### Earlier tags
 
-(no changelog available.)
+(No changelog available.)
