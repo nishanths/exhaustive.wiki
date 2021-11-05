@@ -1,9 +1,11 @@
-# CHANGELOG
-
-> Note: This changelog file lists notable, user-facing changes in a given
+Note: This changelog file lists notable user-facing changes in a given
 tag in comparison to the previous tag.
 
-### unreleased
+### v0.4.0
+
+* `var` declarations cannot be enum members; only `const` can be.
+
+### v0.3.7
 
 * Previously the analzyer incorrectly determined constant values for
   enum members; this has been fixed. This is
