@@ -1,6 +1,6 @@
-CHANGELOG
+# CHANGELOG
 
-Note: This changelog file lists notable, user-facing changes in a given
+> Note: This changelog file lists notable, user-facing changes in a given
 tag in comparison to the previous tag.
 
 ### unreleased
@@ -48,6 +48,6 @@ Documentation changes.
 * The flag `-ignore-pattern` has no effect and is deprecated. Instead see
   the new flag `-ignore-enum-members`, which has the same syntax
   and behavior.
-* A new `checking-strategy` flag has been added; see package 
+* A new `-checking-strategy` flag has been added; see package 
   documentation for details.
 * The analyzer no longer suggests fixes. 
