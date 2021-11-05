@@ -62,3 +62,7 @@ Documentation changes.
 * A new `-checking-strategy` flag has been added; see package 
   documentation for details.
 * The analyzer no longer suggests fixes. 
+
+### earlier tags
+
+(no changelog available.)
