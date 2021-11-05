@@ -1,0 +1,57 @@
+CHANGELOG
+
+Note: This changelog file lists notable, user-facing changes in a given
+tag in comparison to the previous tag.
+
+unreleased
+
+* Previously the analzyer incorrectly determined constant values for
+  enum members; this has been fixed. This is
+  noticable in e.g. iota constants.
+* Previously the analzyer failed to determine constant values for enum
+  members when it could have; this has been fixed. This is most
+  noticable for iota constants.
+
+v0.3.6
+
+* If pass.ImportPackageFact fails, it is reported as a diagnostic via
+  pass.Report. Previously this would result in a returned error from the
+  Analzyer's Run function.
+* The `golang.org/x/tools` dependency has been upgraded.
+
+v0.3.5
+
+Fixed a bug in detection of generated files; the following comment
+was incorrectly detected as indicative of a generated file.
+```
+// Code generated DO NOT EDIT.
+```
+However this does not match the regex in the generated files specification
+```
+^// Code generated .* DO NOT EDIT\.$
+```
+
+v0.3.4
+
+Documentation changes.
+
+v0.3.3
+
+Documentation changes.
+
+v0.3.2
+
+* Documentation changes.
+
+v0.3.1
+
+Documentation changes.
+
+v0.3.0
+
+* The flag `-ignore-pattern` has no effect and is deprecated. Instead see
+  the new flag `-ignore-enum-members`, which has the same syntax
+  and behavior.
+* A new `checking-strategy` flag has been added; see package 
+  documentation for details.
+* The analyzer no longer suggests fixes. 
