@@ -6,7 +6,7 @@ tag in comparison to the previous tag.
 * Flag `-checking-strategy` is deprecated and no longer has any effect.
   The default checking strategy `"value"` is the strategy in use and is the 
   only available strategy.
-* Internal: The analyzer assumes that constant values can always be determined
+* Internal: The analyzer code assumes that constant values can always be determined
   for enum members. This should be a valid assumption because only `const`
   can be enum members.
 
