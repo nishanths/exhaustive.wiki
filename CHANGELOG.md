@@ -1,6 +1,17 @@
 Note: This changelog file lists notable changes in a given
 tag in comparison to the previous tag.
 
+### v0.6.0
+
+* Fix issue #23: same-named enum type in package scope and in inner scope could produce incorrect diagnostic.
+* Address issue #11: The analyzer can now find enums defined in non-package scopes (e.g. inside function body).
+  Switch statements using non-package scoped enums can now be checked for exhaustiveness.
+* The new flag `-package-scope-only` controls the behavior described in the previous item. If enabled, only 
+  package-scoped enums are detected. The flag is off by default, which means that enums in inner scopes
+  will also be found. If you encounter an issue with the new behavior, use `-package-scope-only=false` and
+  create an issue.
+* Documentation changes.
+
 ### v0.5.0
 
 * Flag `-checking-strategy` is deprecated and no longer has any effect.
