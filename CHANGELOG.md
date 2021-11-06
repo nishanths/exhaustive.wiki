@@ -8,7 +8,7 @@ tag in comparison to the previous tag.
   Switch statements using non-package scoped enums can now be checked for exhaustiveness.
 * The new flag `-package-scope-only` controls the behavior described in the previous item. If enabled, only 
   package-scoped enums are detected. The flag is off by default, which means that enums in inner scopes
-  will also be found. If you encounter an issue with the new behavior, use `-package-scope-only=false` and
+  will also be found. If you encounter an issue with the new behavior, use `-package-scope-only=true` and
   create an issue.
 * Documentation changes.
 
