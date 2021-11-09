@@ -1,6 +1,10 @@
 Note: This changelog file lists notable changes in a given
 tag in comparison to the previous tag.
 
+### v0.7.1
+
+Rename `PackageScopeOnly` constant to `PackageScopeOnlyFlag`.
+
 ### v0.7.0
 
 * Address issue #13: define/implement behavior for checking
