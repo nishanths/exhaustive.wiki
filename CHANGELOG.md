@@ -1,6 +1,11 @@
 Note: This changelog file lists notable changes in a given
 tag in comparison to the previous tag.
 
+### v0.7.2
+
+`IgnoreDirectivePrefix` constant no longer exported. (Its behavior
+still remains the same though.)
+
 ### v0.7.1
 
 Rename `PackageScopeOnly` constant to `PackageScopeOnlyFlag`.
