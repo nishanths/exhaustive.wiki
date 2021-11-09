@@ -1,12 +1,12 @@
 Note: This changelog file lists notable changes in a given
 tag in comparison to the previous tag.
 
-### v0.7.0 (upcoming)
+### v0.7.0
 
 * Address issue #13: define/implement behavior for checking
-  exhaustiveness of type-aliased enums. The related documentation is
-  available in the package comment in file doc.go or can be found on
-  the pkg.go.dev page, under the new section 'Exhaustiveness and type
+  exhaustiveness of type aliased enums. The related documentation is
+  available in the package comment in file doc.go or can be found on the
+  pkg.go.dev page, under the new section 'Exhaustiveness and type
   aliases'.
 
 ### v0.6.0
