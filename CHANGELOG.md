@@ -1,7 +1,7 @@
 Note: This changelog file lists notable changes in a given
 tag in comparison to the previous tag.
 
-### v0.7.0 (unreleased)
+### v0.7.0 (upcoming)
 
 * Address issue #13: define/implement behavior for checking
   exhaustiveness of type-aliased enums. The related documentation is
