@@ -5,8 +5,8 @@ tag in comparison to the previous tag.
 
 * Address issue #13: define/implement behavior for checking
   exhaustiveness of type-aliased enums. The related documentation is
-  available in the package comment in file doc.go, or can be found on
-  the pkg.go.dev page under the new section 'Exhaustiveness and type
+  available in the package comment in file doc.go or can be found on
+  the pkg.go.dev page, under the new section 'Exhaustiveness and type
   aliases'.
 
 ### v0.6.0
