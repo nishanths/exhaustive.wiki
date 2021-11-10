@@ -1,6 +1,12 @@
 Note: This changelog file lists notable changes in a given
 tag in comparison to the previous tag.
 
+### v0.7.3
+
+* Dot-imported package constants in case clause work correctly; previously
+  they would be incorrectly reported as missing in the switch.
+* Improve support for same-valued type alias constants.
+
 ### v0.7.2
 
 `IgnoreDirectivePrefix` constant no longer exported. (Its behavior
