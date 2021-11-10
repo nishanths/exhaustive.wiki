@@ -1,6 +1,16 @@
 Note: This changelog file lists notable changes in a given
 tag in comparison to the previous tag.
 
+
+### v0.7.4
+
+Fix detection of generated files. Account for this requirement:
+
+> This line must appear before the first non-comment, non-blank
+> text in the file.
+
+http://golang.org/s/generatedcode
+
 ### v0.7.3
 
 * Dot-imported package constants in case clause work correctly; previously
