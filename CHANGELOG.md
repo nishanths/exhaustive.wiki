@@ -1,6 +1,9 @@
 Note: This changelog file lists notable changes in a given
 tag in comparison to the previous tag.
 
+### v0.7.5, v0.7.6, v.0.7.7
+
+Documentation improvements.
 
 ### v0.7.4
 
