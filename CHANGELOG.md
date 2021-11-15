@@ -1,7 +1,7 @@
 Note: This changelog file lists notable changes in a given
 tag in comparison to the previous tag.
 
-### v0.7.1
+### v0.7.11
 
 * Documentation changes.
 * Switch links from pkg.go.dev to godocs.io.
