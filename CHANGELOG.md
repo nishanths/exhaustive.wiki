@@ -21,7 +21,7 @@ v0.8.0 was accidentally tagged in a non-master branch. v0.8.1, which is effectiv
   ```
 * Add `-explicit-exhaustive-switch` flag. The description for the flag is: only run exhaustive check on switches with "//exhaustive:enforce" comment.
 * Fix [issue 37](https://github.com/nishanths/exhaustive/issues/37). Previously, due to a bug in the comment association logic, exhaustive would have inadvertently missed to check inner (i.e. nested) switch statements if a parent switch statement was marked "//exhaustive:ignore". This has been fixed such that the inner switch statement is now checked. (To ignore the inner switch statement, you should explicitly mark it with "//exhaustive:ignore".)
-* Upgrade to the latest `x/tools`.
+* Upgrade `golang.org/x/tools` dependency.
 
 ### v0.7.11
 
@@ -102,7 +102,7 @@ Rename `PackageScopeOnly` constant to `PackageScopeOnlyFlag`.
 * If pass.ImportPackageFact fails, it is reported as a diagnostic via
   pass.Report. Previously this would result in a returned error from the
   Analzyer's Run function.
-* The `golang.org/x/tools` dependency has been upgraded.
+* Upgrade `golang.org/x/tools` dependency.
 
 ### v0.3.5
 
