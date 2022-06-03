@@ -3,7 +3,7 @@ tag in comparison to the previous tag.
 
 ### v0.8.1
 
-v0.8.0 was accidentally tagged on a non-main branch. v0.8.1, which is effectively the same as v0.8.0, has been tagged correctly on the main branch. 
+v0.8.0 was accidentally tagged in a non-master branch. v0.8.1, which is effectively the same as v0.8.0, has been tagged correctly on `master`. 
 
 ### v0.8.0
 
