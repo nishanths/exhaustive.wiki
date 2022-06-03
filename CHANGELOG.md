@@ -3,9 +3,7 @@ tag in comparison to the previous tag.
 
 ### v0.8.0
 
-* Add `-explicit-exhaustive-switch` flag. The description for the flag is: only run exhaustive check on switches with "//exhaustive:enforce" comment.
-* Fix [issue 37](https://github.com/nishanths/exhaustive/issues/37). Previously, due to a bug in the comment association logic, exhaustive would have inadvertently missed to check inner (i.e. nested) switch statements if a parent switch statement was marked "//exhaustive:ignore". This has been fixed such that the inner switch statement is now checked. (To ignore the inner switch statement, you should explicitly mark it with "//exhaustive:ignore".)
-* `exhaustive` now strictly follows the `go/ast` definition for associated comments. Previously directive comments would have been associated with the switch statement.
+* Breaking change: `exhaustive` now strictly follows the `go/ast` definition for associated comments. Previously directive comments would have been associated with the switch statement.
 
   ```
   switch x { //exhaustive:ignore
@@ -14,9 +12,11 @@ tag in comparison to the previous tag.
   Now they must be moved like so to have effect:
 
   ```
-   //exhaustive:ignore
+  //exhaustive:ignore
   switch x { //exhaustive:ignore
   ```
+* Add `-explicit-exhaustive-switch` flag. The description for the flag is: only run exhaustive check on switches with "//exhaustive:enforce" comment.
+* Fix [issue 37](https://github.com/nishanths/exhaustive/issues/37). Previously, due to a bug in the comment association logic, exhaustive would have inadvertently missed to check inner (i.e. nested) switch statements if a parent switch statement was marked "//exhaustive:ignore". This has been fixed such that the inner switch statement is now checked. (To ignore the inner switch statement, you should explicitly mark it with "//exhaustive:ignore".)
 * Upgrade to the latest `x/tools`.
 
 ### v0.7.11
