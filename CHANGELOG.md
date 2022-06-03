@@ -3,7 +3,7 @@ tag in comparison to the previous tag.
 
 ### v0.8.0
 
-* Breaking change: `exhaustive` now strictly follows the `go/ast` definition for associated comments. Previously directive comments would have been associated with the switch statement.
+* `exhaustive` now strictly follows the `go/ast` definition for associated comments. Previously directive comments would have been associated with the switch statement.
 
   ```
   switch x { //exhaustive:ignore
