@@ -7,7 +7,7 @@ v0.8.0 was accidentally tagged in a non-master branch. v0.8.1, which is effectiv
 
 ### v0.8.0
 
-* `exhaustive` now strictly follows the `go/ast` definition for associated comments. Previously directive comments would have been associated with the switch statement.
+* `exhaustive` now strictly follows the `go/ast` definition for associated comments. Previously, directive comments like the one below would have been associated with the switch statement. 
 
   ```
   switch x { //exhaustive:ignore
