@@ -27,7 +27,7 @@ exhaustive -ignore-enum-types '^reflect\.Kind$|^time\.Duration$'
   parameter. See issue 31 and commit `f71d526`.
 * Type conversions in case clause expressions no longer produce a false positive
   diagnostic. See issue 42 and commit `f71d526`.
-* The diagnostic message now always includes the package name when for members
+* The diagnostic message now always includes the package name for members
   names, even if the symbol is in the same package as the offending line. For
   rationale, see commit message for `f71d526`.
 * The diagnostic message prefix for missing map keys has been edited for
