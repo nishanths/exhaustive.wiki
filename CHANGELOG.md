@@ -195,19 +195,19 @@ was incorrectly detected as indicative of a generated file.
 
 ## v0.3.4
 
-Documentation changes.
+Documentation.
 
 ## v0.3.3
 
-Documentation changes.
+Documentation.
 
 ## v0.3.2
 
-Documentation changes.
+Documentation.
 
 ## v0.3.1
 
-Documentation changes.
+Documentation.
 
 ## v0.3.0
 
