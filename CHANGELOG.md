@@ -1,6 +1,22 @@
 The changelog lists notable changes in a given tag in comparison to the
 previous tag.
 
+## v0.9.1
+
+Add the `-ignore-enum-types` flag. For details see commit `176c4b3`. The
+flag documentation is:
+
+```
+-ignore-enum-types regexp
+  types matching regexp are ignored for exhaustiveness checks
+```
+
+Example usage:
+
+```
+exhaustive -ignore-enum-types "^reflect.Kind$|^time.Duration$"
+```
+
 ## v0.9.0
 
 * Add support for checking exhaustiveness for values whose type is a type
