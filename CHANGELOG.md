@@ -37,7 +37,7 @@ exhaustive -ignore-enum-types "^reflect.Kind$|^time.Duration$"
 
 ## v0.8.3
 
-Documentation fixes.
+Documentation.
 
 ## v0.8.2
 
@@ -86,27 +86,27 @@ effectively the same as `v0.8.0`, has been tagged correctly on `master`.
 
 ## v0.7.10
 
-Documentation improvements.
+Documentation.
 
 ## v0.7.9
 
-Documentation improvements.
+Documentation.
 
 ## v0.7.8
 
-Documentation improvements.
+Documentation.
 
 ## v0.7.7
 
-Documentation improvements.
+Documentation.
 
 ## v0.7.6
 
-Documentation improvements.
+Documentation.
 
 ## v0.7.5
 
-Documentation improvements.
+Documentation.
 
 ## v0.7.4
 
