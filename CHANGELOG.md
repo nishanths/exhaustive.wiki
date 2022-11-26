@@ -18,7 +18,7 @@ flag documentation is:
 Example usage:
 
 ```
-exhaustive -ignore-enum-types "^reflect.Kind$|^time.Duration$"
+exhaustive -ignore-enum-types '^reflect\.Kind$|^time\.Duration$'
 ```
 
 ## v0.9.0
