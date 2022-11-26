@@ -1,6 +1,10 @@
 The changelog lists notable changes in a given tag in comparison to the
 previous tag.
 
+## v0.9.2
+
+Documentation.
+
 ## v0.9.1
 
 Add the `-ignore-enum-types` flag. For details see commit `176c4b3`. The
