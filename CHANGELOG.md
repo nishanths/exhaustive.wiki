@@ -1,6 +1,12 @@
 The changelog lists notable changes in a given tag in comparison to the
 previous tag.
 
+## v0.9.3
+
+* Account for anonymous interfaces in type parameters; see `920609b`.
+* Documentation.
+* Internal: faster test runs; see `9b7ddfe`.
+
 ## v0.9.2
 
 Documentation.
