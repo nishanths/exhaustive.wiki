@@ -14,17 +14,11 @@ Documentation.
 ## v0.9.1
 
 Add the `-ignore-enum-types` flag. For details see commit `176c4b3`. The
-flag documentation is:
+flag documentation is below. See package comment for details.
 
 ```
 -ignore-enum-types regexp
   types matching regexp are ignored for exhaustiveness checks
-```
-
-Example usage:
-
-```
-exhaustive -ignore-enum-types '^reflect\.Kind$|^time\.Duration$'
 ```
 
 ## v0.9.0
