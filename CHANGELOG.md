@@ -1,5 +1,6 @@
 ## v0.9.3
 
+* Upgrade `golang.org/x/tools` dependency to `v0.4.0`.
 * Documentation.
 * Internal: add tests.
 
