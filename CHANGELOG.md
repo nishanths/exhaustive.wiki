@@ -1,5 +1,7 @@
-The changelog lists notable changes in a given tag in comparison to the
-previous tag.
+## v0.9.3
+
+* Documentation.
+* Internal: add tests.
 
 ## v0.9.3
 
