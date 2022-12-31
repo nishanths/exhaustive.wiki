@@ -1,3 +1,5 @@
+The version numbers have no meaning.
+
 ## v0.9.5
 
 Documentation.
