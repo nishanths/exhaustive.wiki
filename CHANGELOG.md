@@ -1,4 +1,4 @@
-The version numbers have no meaning.
+The version numbers have no special meaning.
 
 ## v0.9.5
 
