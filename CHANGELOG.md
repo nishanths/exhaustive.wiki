@@ -1,4 +1,4 @@
-The version numbers have no special meaning.
+The version number components have no special meaning.
 
 ## v0.9.5
 
