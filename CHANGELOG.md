@@ -1,5 +1,10 @@
 The version number components have no special meaning.
 
+## v0.10.0
+
+* More consistent handling for type parameters.
+* Documentation improvements.
+
 ## v0.9.5
 
 Documentation.
