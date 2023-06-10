@@ -1,6 +1,6 @@
 The version numbers have no special meaning.
 
-## Unreleased
+## v0.11.0
 
 * go.mod specifies go 1.18.
 * Upgrade golang.org/x/tools dependency.
