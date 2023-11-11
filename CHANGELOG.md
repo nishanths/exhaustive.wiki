@@ -1,9 +1,14 @@
 The version numbers have no special meaning.
 
+## v0.12.0
+
+* Add new flag `-default-case-required` and related directive comments; see `13ee94a`.
+* Upgrade `golang.org/x/tools` dependency.
+
 ## v0.11.0
 
 * go.mod specifies go 1.18.
-* Upgrade golang.org/x/tools dependency.
+* Upgrade `golang.org/x/tools` dependency.
 
 ## v0.10.0
 
